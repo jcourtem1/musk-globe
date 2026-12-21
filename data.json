@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "lastUpdated": "2026-12-10",
- "generatedAt": "2026-12-10T13:00:00-05:00",
+ "lastUpdated": "2026-12-21",
+ "generatedAt": "2026-12-21T12:00:00Z",
  "title": "Musk company sites – 3D globe",
  "companies": [
   {
@@ -183,7 +183,7 @@
    "floor": "About 10,000,000 sq ft [1]",
    "employees": "16,506 (2025, as reported) [1]",
    "capacity": "Installed per year: Model Y >375,000; Cybertruck >125,000; Cybercab >125,000; 4680 cells >40 GWh (Tesla lists lower bounds) [3]",
-   "latest": "Annual meeting held here Dec 3, 2026. Musk says Cybertruck line winds down around mid-2027 to expand Cybercab, then said 'we'll see' [2]",
+   "latest": "Tesla's Dec 19, 2026 Texas report says it has spent about $25 billion in the state since 2020 and employs 25,106 people in Texas, with $2.4 billion in 2026 wages [5]. Those are statewide figures, not a Giga Texas headcount. The same report says construction began in 2026 on the Fort Bend solar-cell factory, the Austin chip research fab and the Optimus factory [6]. Annual meeting held here Dec 3, 2026. Musk said on Nov 6 that Cybertruck production at Giga Texas will be winding down around mid-2027 to make room for Cybercab [4]; he later hedged ('we'll see') [2]",
    "sources": [
     {
      "label": "Wikipedia: Gigafactory Texas",
@@ -196,6 +196,18 @@
     {
      "label": "Tesla Q3 2026 Update (SEC Exhibit 99.1, Oct 21 2026)",
      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "label": "CNBC: Musk says Cybertruck winds down around mid-2027 (Nov 6 2026)",
+     "url": "https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html"
+    },
+    {
+     "label": "Drive Tesla: Tesla in Texas, $25B and 25,106 employees (Dec 20 2026)",
+     "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
+    },
+    {
+     "label": "TeslaNorth: Tesla says it has spent $25 billion in Texas (Dec 20 2026)",
+     "url": "https://teslanorth.com/2026/12/20/tesla-25-billion-texas-spending-factories/"
     }
    ],
    "categories": [
@@ -220,15 +232,15 @@
    "location": "Inside Gigafactory Texas, Austin",
    "what": "Production of the two-seat Cybercab robotaxi (no steering wheel or pedals).",
    "opened": "First production units reported Feb 2026; pilot production in Tesla's Q1 2026 update, production in Q2 [1]",
-   "expected": "Cybertruck line to be converted for more Cybercab capacity around June–July 2027 (Musk) [1]",
+   "expected": "Cybertruck line to be converted for more Cybercab capacity around June–July 2027 (Musk) [1]. CNBC (Nov 6): Musk said the Texas line would wind down around mid-2027 to make room for Cybercab [6]",
    "capacity": ">125,000 per year installed (lower bound; actual output not disclosed) [2]",
-   "latest": "'Over 1,000 Cybercabs in Texas' (Tesla, Dec 3); 1,224 on the Texas registry [1]. Paid Cybercab rides launch in Miami on Dec 10, 2026, the third city after Austin and Dallas [3][4]. Personal sales at $29,990 + $299/month, first deliveries slated for December [1]",
+   "latest": "'Over 1,000 Cybercabs in Texas' (Tesla, Dec 3). The Texas state registry listed 1,561 Cybercabs among 2,295 Tesla robotaxi vehicles as of Dec 13, 2026; registered, not necessarily in service [1]. Tesla Mag's Dec 19 registry read lists 1,712 Cybercabs; that later count is a secondary tally [7]. Paid Cybercab rides launched in Miami on Dec 10. Personal sales at $29,990 + $299/month. Invited buyers have delivery paperwork, and one Austin buyer said on Dec 21 that he received wiring instructions, but Tesla has not confirmed a customer handover [1][7]",
    "flags": [
     "Miami fleet plan of 175–250 Cybercabs comes from a reported first-responder training slide, not a Tesla statement [5]"
    ],
    "sources": [
     {
-     "label": "Tesla News Wire: Giga Texas tracker (Dec 6 2026)",
+     "label": "Tesla News Wire: Giga Texas tracker (updated Dec 16 2026)",
      "url": "https://teslanewswire.com/giga-texas-tracker"
     },
     {
@@ -246,6 +258,14 @@
     {
      "label": "Not a Tesla App: Miami Cybercab plan (Dec 2 2026)",
      "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10"
+    },
+    {
+     "label": "CNBC: Musk says Cybertruck winds down around mid-2027 (Nov 6 2026)",
+     "url": "https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html"
+    },
+    {
+     "label": "Tesla Mag: Austin buyer received wiring instructions; no Tesla delivery confirmation (Dec 21 2026)",
+     "url": "https://www.tesla-mag.com/cybercab-premier-client-austin-virement-livraison-noel/"
     }
    ],
    "categories": [
@@ -312,6 +332,10 @@
     {
      "label": "Manufacturing Dispatch: Fremont Optimus line commissioned (Dec 3 2026)",
      "url": "https://manufacturingdispatch.com/news/tesla-optimus-fremont-production-line-1-million-robots/"
+    },
+    {
+     "label": "TeslaNorth: Tesla Texas report, Optimus factory construction started (Dec 20 2026)",
+     "url": "https://teslanorth.com/2026/12/20/tesla-25-billion-texas-spending-factories/"
     }
    ],
    "categories": [
@@ -319,7 +343,8 @@
    ],
    "charts": [
     "teslaDeliveries"
-   ]
+   ],
+   "latest": "Tesla's Dec 19 Texas report says construction of the Optimus factory began in 2026, that it will require billions of dollars and thousands of jobs, and gives no opening date [3]. Target remains 10,000,000 robots per year (Tesla, Dec 3) [1][2]. Drone observers still describe steel erection; Tesla has not published a completion date."
   },
   {
    "id": "tesla-terafab-research",
@@ -333,7 +358,7 @@
    "what": "Chip research fab (Intel as foundry partner) developing processes for Tesla AI chips; volume production goes to Terafab Gibbons Creek.",
    "opened": "Groundbreaking shown in Tesla's Q1 2026 update [1]; steel erection since October 2026 (reported) [2]",
    "floor": "About 2M sq ft of cleanroom (AustinIO) [2]",
-   "capacity": "Development scale; $3B Tesla initial investment (AustinIO) [2]",
+   "capacity": "Development scale. Tesla's Dec 19 Texas report puts the semiconductor research facility at an $8 billion investment and at least 500 jobs by 2030 [3]. An earlier AustinIO figure of a $3B initial investment is superseded by that company figure [2]",
    "flags": [
     "Floor area and cost are AustinIO figures, not Tesla disclosures"
    ],
@@ -345,6 +370,14 @@
     {
      "label": "AustinIO: Terafab Research Fab at Giga Texas",
      "url": "https://austinio.com/giga-texas-terafab.php"
+    },
+    {
+     "label": "Drive Tesla: Texas report lists $8B chip research fab and 500+ jobs by 2030 (Dec 20 2026)",
+     "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
+    },
+    {
+     "label": "TeslaNorth: Tesla Texas report, chip fab commissioning in 2027 (Dec 20 2026)",
+     "url": "https://teslanorth.com/2026/12/20/tesla-25-billion-texas-spending-factories/"
     }
    ],
    "categories": [
@@ -352,7 +385,9 @@
    ],
    "charts": [
     "teslaDeliveries"
-   ]
+   ],
+   "latest": "Tesla says it plans to start commissioning equipment at the Austin chip fab in 2027; that is a setup milestone, not commercial chip production [4]",
+   "employees": "At least 500 by 2030 (Tesla projection, not current headcount) [3]"
   },
   {
    "id": "tesla-cathode",
@@ -444,7 +479,7 @@
    "opened": "Early production began October 2026; line commissioned (announced Dec 3, 2026) [1]",
    "expected": "'Very useful robot made at scale' roughly Q4 2027 (Musk) [1]",
    "capacity": "Designed for 1,000,000 robots per year (Tesla); Tesla's Q3 table lists 'Early Ramp' with no figure [1][2]",
-   "latest": "Musk: at least another year to reach 20,000 robots a week [1]",
+   "latest": "Reported, unconfirmed by Tesla: a Kalshi post, via Crypto Briefing (Dec 12), says weekly output settled near 1,000 Optimus robots at Fremont by mid-December 2026, cumulative production passed 10,000 by the end of November, a late-December stress test would run 2,000–2,500 a week, and a commercial Beta is expected around April 2027. None of these figures are in Tesla's capacity table [3]. Musk: at least another year to reach 20,000 robots a week [1]",
    "flags": [
     "1M/yr is design capacity, not output"
    ],
@@ -456,6 +491,10 @@
     {
      "label": "Tesla Q3 2026 Update (SEC Exhibit 99.1, Oct 21 2026)",
      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "label": "Crypto Briefing: Kalshi post on Optimus output (Dec 12 2026, not confirmed by Tesla)",
+     "url": "https://cryptobriefing.com/tesla-reportedly-producing-1000-optimus-robots-week/"
     }
    ],
    "categories": [
@@ -613,7 +652,7 @@
    "what": "Model 3 and Model Y (including Model Y L) for China, Europe (Model 3), Asia-Pacific and Canada.",
    "opened": "Production began late 2019 [2]",
    "capacity": ">950,000 Model 3/Y per year [1]",
-   "latest": "5,000,000th car built Dec 7, 2026; about 56% of Tesla's Jan–Sep 2026 output (Learn My EV calculation) [2]",
+   "latest": "5,000,000th car, a gold Model Y L, built Dec 7, 2026, in less than 12 months after the 4 millionth (Dec 8, 2025) [4]. About 56% of Tesla's Jan–Sep 2026 output (Learn My EV calculation) [2]",
    "sources": [
     {
      "label": "Tesla Q3 2026 Update (SEC Exhibit 99.1, Oct 21 2026)",
@@ -626,6 +665,10 @@
     {
      "label": "Wikipedia: Gigafactory Shanghai",
      "url": "https://en.wikipedia.org/wiki/Gigafactory_Shanghai"
+    },
+    {
+     "label": "Xinhua: Shanghai Gigafactory rolls out 5 millionth vehicle (Dec 7 2026)",
+     "url": "https://english.news.cn/20261207/5130ef181ad848888a36567e3a48a55c/c.html"
     }
    ],
    "categories": [
@@ -677,9 +720,9 @@
    "what": "Model Y; 4680 cell production under construction.",
    "opened": "Opened 2022 [2]",
    "land": "About 3 km² (≈740 acres) [3]",
-   "employees": "About 11,500 (Wikipedia) [3]",
+   "employees": "About 13,000 (plant manager André Thierig to dpa, Dec 20, 2026) [6]",
    "capacity": ">375,000 Model Y per year [1]; 4680 cells under construction, 18 GWh planned [1][2]",
-   "latest": "Record production in Q3 2026 [1]; hiring toward 7,500 cars a week; €3B Cybercab hall announced Nov 16, 2026 [2]",
+   "latest": "Plant manager André Thierig said Giga Berlin reached 7,500 Model Ys a week at the start of December, the maximum of the current expansion stage [5]. He told dpa the plant employs about 13,000 people and that a substantial four-digit number of additional employees will be needed for the new hall; the exact hiring figure is not yet known [6]. Battery cell production is scheduled to begin around mid-2027 [5]. Brandenburg opened permit application G-30-2026-140 for public review on Dec 10, 2026. It covers preparing the north site, not construction of the hall. Documents are open through Jan 11 and objections through Feb 11 [4].",
    "sources": [
     {
      "label": "Tesla Q3 2026 Update (SEC Exhibit 99.1, Oct 21 2026)",
@@ -692,6 +735,18 @@
     {
      "label": "Wikipedia: Gigafactory Berlin-Brandenburg",
      "url": "https://en.wikipedia.org/wiki/Gigafactory_Berlin-Brandenburg"
+    },
+    {
+     "label": "TeslaNorth: Giga Berlin north-site permit open for review (Dec 10 2026)",
+     "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/"
+    },
+    {
+     "label": "Drive Tesla: Giga Berlin builds 7,500 Model Ys a week (Dec 17 2026)",
+     "url": "https://driveteslacanada.ca/news/giga-berlin-7500-model-y-week-maximum-capacity/"
+    },
+    {
+     "label": "dpa via Yahoo: plant manager expects thousands of new jobs (Dec 20 2026)",
+     "url": "https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html"
     }
    ],
    "categories": [
@@ -715,18 +770,35 @@
    "location": "North of the existing plant, Grünheide, Germany",
    "what": "New production building for Cybercab, plus ancillary buildings and a second wastewater plant.",
    "opened": "Building application before end of 2026; groundbreaking planned H1 2027 [1]",
-   "expected": "Production start 2029 [1]",
-   "floor": "Reported to be bigger than the original factory (employee post, not Tesla) [1]",
+   "expected": "The filing lists January 2029 as the planned start of operations for the expanded facility; that is the timetable in the application, not an approval [2]. Electrek had reported a 2029 production start for the Cybercab hall [1]",
+   "floor": "Plant manager: production area almost two and a half times the main building [4]",
    "capacity": "Up to 1,000,000 Cybercabs per year (design); first investment about €3B [1]",
-   "latest": "EU rules currently cap a driverless vehicle type at 1,500 registrations a year [1]",
+   "latest": "On Dec 20, plant manager André Thierig told dpa the €3 billion hall could eventually build up to 1 million Cybercabs a year, that thousands of additional workers will be needed, and that the exact hiring number is not yet known [3]. He said Tesla intends to file the second partial permit, with a request for early construction, still in December [4]. Site preparation is expected in Q1 2027, first building areas ready for production equipment around mid-2028, and production targeted for 2029 [3]. The Dec 10 north-site permit still covers preparation only [2]. EU rules currently cap a driverless vehicle type at 1,500 registrations a year [1].",
    "flags": [
     "Floor-area claim is a leak from a plant engineer",
-    "Coordinates approximate"
+    "Coordinates approximate",
+    "Dec 10 filing is site preparation and does not name Cybercab"
    ],
    "sources": [
     {
      "label": "Electrek: €3B Cybercab factory at Giga Berlin (Nov 16 2026)",
      "url": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"
+    },
+    {
+     "label": "TeslaNorth: Giga Berlin north-site permit open for review (Dec 10 2026)",
+     "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/"
+    },
+    {
+     "label": "dpa via Yahoo: thousands of jobs and €3B Cybercab hall (Dec 20 2026)",
+     "url": "https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html"
+    },
+    {
+     "label": "Der Spiegel: Grünheide robotaxi hall, second partial permit in December (Dec 20 2026)",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6"
+    },
+    {
+     "label": "Drive Tesla: second hall planned for Cybercab, production 2029 (Dec 17 2026)",
+     "url": "https://driveteslacanada.ca/news/giga-berlin-7500-model-y-week-maximum-capacity/"
     }
    ],
    "categories": [
@@ -735,7 +807,8 @@
    "charts": [
     "teslaVehicleCapacity",
     "teslaDeliveries"
-   ]
+   ],
+   "employees": "A substantial four-digit number of additional employees; exact figure not disclosed [3]"
   },
   {
    "id": "tesla-nevada",
@@ -876,7 +949,7 @@
    "location": "1 Rocket Road, Starbase, Cameron County, Texas, USA",
    "what": "Starship and Super Heavy production; SpaceX's corporate headquarters.",
    "capacity": "Licence: up to 25 Starship launches and 50 landings a year; FAA studying 100, then up to 456 a year [3]",
-   "latest": "Gigabay integration hall under construction [4]. Flight 15 (Nov 13, 2026) deployed 26 V3 Starlinks and the ship was caught by the Pad 2 tower [3]",
+   "latest": "Flight 16 had not flown as of this Dec 21 refresh. SpaceX scrubbed the Dec 20 attempt after a significant leak in the ground-side propellant system and is targeting Dec 21, with a backup on Dec 22 and a stand-down until Jan 4 if needed [6][7]. Flight 15 remains the latest completed flight: Ship 42 and Booster 22 lifted off Nov 13, 2026, deployed 26 Starlink V3 satellites, and the ship was caught on Nov 14. Booster 22 aborted its return, diverted to the Gulf, and its flight-termination system was triggered [5].",
    "sources": [
     {
      "label": "Wikipedia: SpaceX",
@@ -893,6 +966,18 @@
     {
      "label": "Starship Desk: Gigabay (Starbase)",
      "url": "https://starshipdesk.com/s/gigabay-tx/"
+    },
+    {
+     "label": "NASASpaceflight: Starship Flight 15 (Nov 12 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/"
+    },
+    {
+     "label": "SpaceX: Starship Flight 16 mission page (targeting Dec 21 2026)",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "label": "Spaceflight Now: Flight 16 scrubbed after ground-side propellant leak (Dec 20 2026)",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
     }
    ],
    "categories": [
@@ -915,7 +1000,7 @@
    "location": "Boca Chica, Starbase, Texas, USA",
    "what": "Starship orbital launch and catch towers.",
    "capacity": "25 launches + 50 landings a year authorized [1]. Starship flew 4 times in 2026 (Flights 12–15) [4]",
-   "latest": "Flight 16 (Ship 43 / Booster 23) NET Dec 16, 2026; FAA hazard window Dec 16–22, no SpaceX date [2][3]",
+   "latest": "Flight 16 (Ship 43 / Booster 23) is stacked on Pad 2 [7]. The Dec 20 attempt was scrubbed for a ground-side propellant leak. SpaceX is targeting Dec 21, window opening 3:00 p.m. CT (21:00 UTC), with Dec 22 as backup [5][6]. The flight had not launched when this file was updated. Mission plan: 24 Starlink V3 satellites and a catch of both stages.",
    "sources": [
     {
      "label": "RGV Industries: FAA Starbase review, 25 → 456 launches/yr (Dec 2026)",
@@ -932,6 +1017,18 @@
     {
      "label": "Pad Zero: SpaceX launches in 2026 (to Dec 10)",
      "url": "https://padzero.space/launches/year/2026/"
+    },
+    {
+     "label": "SpaceX: Starship Flight 16, window opens 3:00 p.m. CT Dec 21",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "label": "Spaceflight Now: Dec 20 scrub, next attempt Dec 21 (Dec 20 2026)",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    },
+    {
+     "label": "NASASpaceflight: Ship 43 stacked on Booster 23 on Pad 2 (Dec 19 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
     }
    ],
    "categories": [
@@ -1017,6 +1114,10 @@
     {
      "label": "SpaceX Unpacked: Falcon & Dragon stats (Oct 2026)",
      "url": "https://spacexunpacked.com/falcon"
+    },
+    {
+     "label": "NovΔ mAInd: Amazon Leo LF-04 launched Dec 19 2026",
+     "url": "https://nova-maind.com/launches/operator/spacex"
     }
    ],
    "categories": [
@@ -1026,7 +1127,8 @@
     "spacexLaunches",
     "starlinkSubsM",
     "starlinkWorking"
-   ]
+   ],
+   "latest": "Amazon Leo LF-04 launched from SLC-40 on Dec 19, 2026, and was listed successful [3]."
   },
   {
    "id": "spacex-lc39a",
@@ -1037,9 +1139,9 @@
    "lng": -80.6044,
    "location": "Kennedy Space Center, Merritt Island, Florida, USA",
    "what": "Falcon Heavy and Falcon 9 pad, and the first Florida Starship pad.",
-   "capacity": "222 launches from the pad historically, including Apollo and Shuttle (Wikipedia count) [1]",
-   "latest": "SpaceX VP: '39A is complete and ready for launch' (Dec 5, 2026). Falcon Heavy flew the Roman Space Telescope (Aug 30) and NROL-97 (Oct 2) in 2026 [2][3]",
-   "expected": "First Florida Starship launch 'next month' per Musk (Dec 8); Starship Desk best-case estimate Feb 4, 2027 [2]",
+   "capacity": "222 launches from the pad historically, including Apollo and Shuttle (Wikipedia count) [1]. The FAA has completed its review for up to 44 Starship launches a year from LC-39A [4]",
+   "latest": "Booster 24 was lifted onto the LC-39A launch mount on Dec 17 and completed a partial tanking test on Dec 18, the first Starship propellant load in Florida [5][6]. SpaceX said the booster will return to the Gigabay for engine installation ahead of a planned static fire in January [6]. NASASpaceflight reports SpaceX does not yet hold a Starship launch license for LC-39A, though pad testing is permitted, and puts a first Florida launch around February 2027 [5]. SpaceX has not announced a Florida launch date.",
+   "expected": "Early 2027, with no SpaceX date. Musk wrote on Dec 7 that Starship would launch from Cape Canaveral 'next month.' KSC Director Brian Hughes said Dec 9 the company could be on track for a late-January launch if the next Texas flight goes well [4]. Starship Desk's earlier best case was Feb 4, 2027 [2]",
    "sources": [
     {
      "label": "Wikipedia: LC-39A",
@@ -1052,6 +1154,18 @@
     {
      "label": "SpaceX Unpacked: Falcon & Dragon stats (Oct 2026)",
      "url": "https://spacexunpacked.com/falcon"
+    },
+    {
+     "label": "Spaceflight Now: Super Heavy Booster 24 arrives in Florida (Dec 14 2026)",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    },
+    {
+     "label": "NASASpaceflight: Booster 24 first tanking test at LC-39A (Dec 19 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+    },
+    {
+     "label": "Space.com: SpaceX fuels Super Heavy at Pad 39A (Dec 20 2026)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
     }
    ],
    "categories": [
@@ -1072,7 +1186,7 @@
    "lng": -80.5668,
    "location": "Cape Canaveral Space Force Station, Florida, USA",
    "what": "Two Starship pads, SLC-37A and SLC-37B.",
-   "latest": "37A tower stacked, pad under construction; 37B foundations only (Oct 2026) [1]",
+   "latest": "37A tower stacked, pad under construction; 37B foundations only (Oct 2026) [1]. The FAA review of up to 76 Starship launches a year from SLC-37 is still underway [3]",
    "expected": "37A likely 'another year or more' to become operational (NSF, Oct 2026) [1]",
    "sources": [
     {
@@ -1082,6 +1196,10 @@
     {
      "label": "Wikipedia: SLC-37",
      "url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Space_Launch_Complex_37"
+    },
+    {
+     "label": "Spaceflight Now: Super Heavy Booster 24 arrives in Florida (Dec 14 2026)",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
     }
    ],
    "categories": [
@@ -1103,7 +1221,7 @@
    "approx": true,
    "location": "Roberts Road, Merritt Island / Kennedy Space Center, Florida, USA",
    "what": "Florida Starship processing and production campus; the Gigabay will process the first Florida ship and load Starlink V3 satellites.",
-   "latest": "SpaceX (Dec 7): the first Florida ship ships by barge after January static fires at Starbase [1]",
+   "latest": "Booster 24 left the Gigabay, stood on LC-39A from Dec 17, and completed a partial tanking test on Dec 18. SpaceX said it will return to the Florida Gigabay for engine installation ahead of a planned static fire in January [3]. The upper stage for the first Florida flight, Ship 44, is still at Starbase and is expected at Kennedy in January [4].",
    "flags": [
     "Coordinates approximate (road level)"
    ],
@@ -1111,6 +1229,18 @@
     {
      "label": "Starship Desk: Florida sites (Dec 10 2026)",
      "url": "https://starshipdesk.com/florida/"
+    },
+    {
+     "label": "Spaceflight Now: Super Heavy Booster 24 arrives in Florida (Dec 14 2026)",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    },
+    {
+     "label": "Space.com: Booster 24 returns to the Gigabay for engine installs (Dec 20 2026)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    },
+    {
+     "label": "NASASpaceflight: Booster 24 tanking test; Ship 44 still at Starbase (Dec 19 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
     }
    ],
    "categories": [
@@ -1132,7 +1262,7 @@
    "location": "Vandenberg Space Force Base, California, USA",
    "what": "West Coast Falcon 9 pad (Starlink polar shells, NRO, SDA).",
    "capacity": "About 246 Falcon 9 launches from the pad (Wikipedia count) [1]; Vandenberg authorized for up to 100 Falcon launches a year [2]",
-   "latest": "NROL-53 scheduled Dec 10, 2026 [3]",
+   "latest": "USSF-491 launched from SLC-4E on Dec 17, 2026 [5]. Starlink Group 15-21, carrying 27 satellites, was postponed from Dec 20 and is targeted for Dec 23 [4].",
    "sources": [
     {
      "label": "Wikipedia: Vandenberg SLC-4",
@@ -1145,6 +1275,14 @@
     {
      "label": "Pad Zero: SpaceX launches in 2026 (to Dec 10)",
      "url": "https://padzero.space/launches/year/2026/"
+    },
+    {
+     "label": "Noozhawk: Starlink Group 15-21 delayed to Dec 23 (Dec 19 2026)",
+     "url": "https://www.noozhawk.com/vandenbergs-next-mission-spacex-rocket-launch-with-starlink-satellites/"
+    },
+    {
+     "label": "NovΔ mAInd: USSF-491 launched Dec 17 2026",
+     "url": "https://nova-maind.com/launches/operator/spacex"
     }
    ],
    "categories": [
@@ -1197,7 +1335,7 @@
    "floor": "About 1.1M sq ft, rising to about 1.6M sq ft [1]",
    "employees": "About 1,590 SpaceX staff at Bastrop (June 2026) [1]",
    "capacity": "About 15,000 dishes a day (March 2025); target 10M kits a year by end of 2026 [1][2]",
-   "latest": "$855M expansion approved May 26, 2026; packaging line targeted end of 2026, full scale may slip to mid-2027 [1]",
+   "latest": "On Dec 16, 2026, SpaceX registered a Texas filing for a $60 million, 1.1 million sq ft parking garage at 858 FM 1209, with future fitness, restaurant and clinic space. The filing lists construction from Jan 1, 2027 to Jan 1, 2028; those dates are owner estimates [3]. Earlier: $855M expansion approved May 26, 2026; packaging line targeted end of 2026, full scale may slip to mid-2027 [1]",
    "flags": [
     "10M kits/yr is a target"
    ],
@@ -1209,6 +1347,10 @@
     {
      "label": "Austin Business Journal: Starlink production moving to Bastrop (May 26 2026)",
      "url": "https://www.bizjournals.com/austin/news/2026/05/26/spacex-bastrop-county-starlink-incentives.html"
+    },
+    {
+     "label": "Bastropia: SpaceX files $60M Bastrop parking garage (Dec 20 2026)",
+     "url": "https://bastropia.com/news/spacex-bastrop-60m-parking-garage-amenity-hub-fm-1209-dec-20-2026"
     }
    ],
    "categories": [
@@ -1278,6 +1420,10 @@
     {
      "label": "Wikipedia: Starlink",
      "url": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Orbinauts: Starlink tracker (third-party count, Dec 21 2026)",
+     "url": "https://orbinauts.com/satellites/starlink"
     }
    ],
    "categories": [
@@ -1287,7 +1433,8 @@
     "spacexLaunches",
     "starlinkSubsM",
     "starlinkWorking"
-   ]
+   ],
+   "latest": "Third-party tracker count, not a SpaceX figure: 11,137 Starlink satellites in orbit and 11,079 active as of Dec 21, 2026 (Orbinauts; active means listed working by Jonathan McDowell) [2]. That is lower than the Dec 14 tracker count of 11,154 in orbit and 11,096 active, consistent with deorbits. No new Starlink batch had been catalogued."
   },
   {
    "id": "spacex-terafab",
@@ -1391,7 +1538,7 @@
    "what": "Gigawatt-class AI campus (Macrohard building and neighbours), shared with Anthropic, Google, Reflection and others.",
    "opened": "Site bought March 2025; online January 2026 [1]",
    "capacity": "Epoch AI estimate: about 1.25 GW IT and 1.48M H100e, projected 1.78 GW by March 2027 [2]. Musk: about 1.2M Blackwell GPUs across Colossus 2 sites by end of 2026; planned Macrohard 330k, Macroharder 220k, Minihard 220k GPUs [1]",
-   "latest": "Connected to the TVA grid over Thanksgiving weekend ('almost a gigawatt', Musk) [3]; main building permit $1.81B (Feb 9, 2026) [4]",
+   "latest": "Connected to the TVA grid over Thanksgiving weekend. Musk said it was connected \"at half a megavolt\" and would supply nearly 1 GW of additional power [6]; DCD reported \"almost a gigawatt\" [3]. Main building permit $1.81B (Feb 9, 2026) [4]",
    "flags": [
     "GPU counts are Musk claims",
     "MW / H100e are Epoch estimates"
@@ -1416,6 +1563,10 @@
     {
      "label": "Wikipedia: SpaceX Super Intelligence (formerly xAI)",
      "url": "https://en.wikipedia.org/wiki/SpaceX_Super_Intelligence"
+    },
+    {
+     "label": "Focal News: Colossus 2 drawing power from the TVA grid (Dec 1 2026)",
+     "url": "https://focalnews.org/nashville-tn/local/musks-colossus-2-ai-data-center-now-drawing-power-from-tva-grid"
     }
    ],
    "categories": [
@@ -1438,7 +1589,7 @@
    "what": "Minihard / Macroharder data centers and the gas-turbine plant (MZX Tech) that powers Colossus 2.",
    "capacity": "Air permit for 41 permanent turbines, about 1.2 GW (MDEQ, March 10, 2026) [1]",
    "expected": "Permanent 1.2 GW plant and removal of all temporary turbines by July 2027 [1][2]",
-   "latest": "Temporary turbines cut from 45 to 21 in early December, 12 by year-end; 64-ft noise wall planned; NAACP Clean Air Act suit continues [1][2]. Mississippi announced a $20B+ investment in Jan 2026 [3]",
+   "latest": "Southaven Mayor Darren Musselwhite says SpaceX plans a 64-ft (six-story) noise wall around the gas-turbine plant, to be in place by the end of January [4]. Residents have sued over near-constant noise [4]. An MIT study published Dec 8 in PNAS, using NASA's TEMPO satellite, estimated the Southaven plant averaged about 870 kg of nitrogen oxides an hour after February 2026, peaking at about 1,250 kg an hour in August — roughly 19 times the rate if the turbines had standard emissions controls of the kind in the March 2026 permit for 41 permanent turbines. The study does not say whether a permit was violated [5]. Temporary turbines were reported cut from 45 to 21 in early December, toward 12 by year-end; the NAACP Clean Air Act suit continues [1][2] On Dec 17, Mayor Musselwhite said he expects the Southaven investment to roughly double from $20 billion to about $40 billion and to bring about 1,000 permanent jobs. SpaceX has not confirmed the higher figure [6][7].",
    "sources": [
     {
      "label": "Colossus 2 2026 status and lawsuit timeline",
@@ -1451,6 +1602,22 @@
     {
      "label": "Compute Census: xAI campuses (Dec 5 2026)",
      "url": "https://computecensus.com/ai-data-centers/xai/"
+    },
+    {
+     "label": "The AI Insider: 64-foot Southaven noise wall (Dec 14 2026)",
+     "url": "https://theaiinsider.tech/2026/12/14/spacex-to-build-64-foot-wall-around-power-plant-for-its-colossus-ai-data-centers/"
+    },
+    {
+     "label": "Billionaires.Africa: MIT TEMPO study of Colossus 2 NOx (Dec 13 2026)",
+     "url": "https://www.billionaires.africa/2026/12/13/billionaire-elon-musks-ai-data-center-emits-19-times-expected-pollution-mit-finds/"
+    },
+    {
+     "label": "DeSoto County News: mayor says Southaven investment could double to $40B (Dec 17 2026)",
+     "url": "https://desotocountynews.com/mississippi-news/spacexai-southaven-investment-40-billion/"
+    },
+    {
+     "label": "Billionaires.Africa: SpaceX has not confirmed the $40B figure (Dec 19 2026)",
+     "url": "https://www.billionaires.africa/2026/12/19/billionaire-elon-musks-spacex-could-double-mississippi-data-center-spending-to-40-billion/"
     }
    ],
    "categories": [
@@ -1491,7 +1658,8 @@
    "charts": [
     "colossusGPUs",
     "computePower"
-   ]
+   ],
+   "latest": "Musk's October target was Gun Range by the end of November and Spam in December [1]. No company confirmation that Spam was online was found for this Dec 21 refresh. Status stays under construction."
   },
   {
    "id": "xai-colossus3",
@@ -1502,16 +1670,17 @@
    "lat": 32.0594,
    "lng": -109.8894,
    "approx": true,
-   "location": "Beside the Apache Generating Station near Willcox Playa, Cochise County, Arizona, USA",
+   "location": "Along U.S. 191 near Cochise and Willcox, next to the Apache Generating Station, Cochise County, Arizona, USA",
    "what": "6 GW AI supercomputing campus; applicant SpaceX, up to nine computing buildings.",
-   "opened": "Planning & Zoning Commission approved the special use permit 7-2 on Dec 9, 2026 [1][2]",
-   "expected": "Groundbreaking hoped for April 2027; development agreement estimated April–May 2027; appeal window to about Dec 24, 2026 [1][2][3]",
-   "land": "747 acres approved; revised plan about 1,351 acres [3]",
+   "opened": "Planning & Zoning Commission approved special-use permit SU26-22, 7-2, late on Dec 9, 2026, after a hearing of more than nine hours. It kept 13 staff conditions and added two: verifiable offsets for all water used, and no evaporative spray or mist cooling [6][7]",
+   "expected": "The decision stands unless appealed to the Board of Supervisors within 15 days, to about Dec 24, 2026 [6][7]. Groundbreaking hoped for April 2027; a development agreement is still required, estimated April–May 2027 [1][2]",
+   "land": "The special-use authorization initially covers the 747 acres in the original public notice [7]. SpaceX's Nov 30 application puts the site at about 1,351 acres (the hearing agenda lists about 747): about 797 acres for the nine computing buildings and about 206 acres west of U.S. 191 for construction laydown and parking only [6]",
    "employees": "About 5,500 construction and 1,000 permanent jobs (SpaceX) [4]",
    "capacity": "Up to 6,000 MW phased; 24 GWh battery; dry cooling, routine water capped at 15 acre-ft a year [2][5]",
-   "latest": "About $50B (SpaceX). Arizona AG Mayes sought a delay; 81 of 114 speakers opposed or asked to wait [3][4]",
+   "latest": "About $50B (SpaceX) [7]. After the vote, Attorney General Kris Mayes said the process is \"moving far too fast\" [6]. The county says appeals, with a $600 fee, are due by 5 p.m. on Dec 24, 2026 [9]. KTAR reported opponents expected to file at least one appeal on Dec 23; no filed appeal was confirmed for this refresh [8]. A development agreement and Arizona Corporation Commission approval of the power contract are still required before construction.",
    "flags": [
-    "Coordinates are the Apache Generating Station; campus parcels not mapped",
+    "Coordinates stay on the Apache Generating Station (32.0594, -109.8894). Sources place the campus along U.S. 191 near Cochise and Willcox, next to that plant; they do not publish a different pin",
+    "The Dec 9 hearing was in Bisbee, the county seat. The site entry does not place the campus near Bisbee",
     "$50B is SpaceX's own figure"
    ],
    "sources": [
@@ -1534,6 +1703,22 @@
     {
      "label": "The Next Web: Colossus 3 beside Apache Generating Station (Dec 10 2026)",
      "url": "https://thenextweb.com/news/spacex-arizona-supercomputer-campus-county-approval"
+    },
+    {
+     "label": "Tucson Daily Brief: Colossus 3 Cochise timeline (updated Dec 13 2026)",
+     "url": "https://tucsondailybrief.com/tracking/spacex-cochise-timeline.html"
+    },
+    {
+     "label": "Arizona Globe: P&Z approves Colossus 3 despite Mayes (Dec 10 2026)",
+     "url": "https://arizonaglobe.com/business/cochise-county-approves-50-billion-spacex-project-despite-mayes-objections/"
+    },
+    {
+     "label": "KTAR: opponents plan to appeal Colossus 3 approval (Dec 16 2026)",
+     "url": "https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned"
+    },
+    {
+     "label": "Cochise County: SU26-22 appeal deadline Dec 24, 2026 at 5 p.m.",
+     "url": "https://cochise.az.gov/1014/Data-Centers/"
     }
    ],
    "categories": [
@@ -1664,12 +1849,17 @@
     {
      "label": "AustinIO: SpaceX Bastrop Complex",
      "url": "https://austinio.com/bastrop-complex.html"
+    },
+    {
+     "label": "BrowserAct: X addresses, Austin vs Bastrop, checked against terms versions",
+     "url": "https://www.browseract.com/blog/x-corp-address"
     }
    ],
    "categories": [
     "hq"
    ],
-   "charts": []
+   "charts": [],
+   "latest": "No X-specific operating news was verified for Dec 14–21, 2026. Directories still list the Bastrop headquarters. X's terms effective Oct 9, 2026 have been reported as listing an Austin principal place of business; that is a legal address, not a confirmed office move."
   },
   {
    "id": "x-sf",
@@ -1702,7 +1892,7 @@
    "location": "Fremont, California, USA",
    "what": "Brain-computer interface company headquarters [1].",
    "employees": "About 375 (Neura Pod estimate, Nov 2026) [2]",
-   "latest": "35 people implanted as of Nov 25, 2026 [2]; first pivotal trial approved by the FDA (Dec 2026) [3]",
+   "latest": "Neuralink said in a technical update dated Dec 8 that the FDA let it investigate unsupervised at-home robotic-arm use for some CONVOY participants. TechTimes found no separate FDA statement confirming that approval [4]. The same report says Neuralink announced on Nov 25 that the FDA had approved its first pivotal LINK trial, for people with ALS. WIRED (Dec 1) reports that ALS pivotal-trial clearance, according to Neuralink, and quotes cofounder DJ Seo that it will enroll 20 participants over three months. A start date is not disclosed [3][4]. 35 people implanted as of Nov 25, 2026 [2] On Dec 19–20, Neuralink president DJ Seo posted a Telepathy user-interface demo. Secondary reports say the system is implanted in more than 30 participants; that is not a new official count, and the site figure remains 35 as of Nov 25 [5]. Neuralink's updates page had no newer company post than the Dec 8 robotic-arm note [6]. The device remains investigational.",
    "flags": [
     "Coordinates are city-level; building not verified",
     "Headcount is an estimate"
@@ -1719,6 +1909,18 @@
     {
      "label": "WIRED: Neuralink widens its lead (Dec 1 2026)",
      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    },
+    {
+     "label": "TechTimes: Neuralink Dec 8 update on at-home robotic arm (Dec 10 2026)",
+     "url": "https://www.techtimes.com/articles/332446/20261210/neuralink-says-fda-allowed-unsupervised-robotic-arm-use-home-data-now-trains-brain-decoder.htm"
+    },
+    {
+     "label": "NeuraBC: DJ Seo Telepathy UI demo (Dec 20 2026)",
+     "url": "https://www.neurabc.com/neuralink-debuts-telepathy-user-interface-enabling-mind-control-of-computer-and-phone/"
+    },
+    {
+     "label": "Neuralink updates page (checked Dec 21 2026; latest company post still Dec 8)",
+     "url": "https://neuralink.com/updates/"
     }
    ],
    "categories": [
@@ -1736,7 +1938,7 @@
    "lng": -97.5419,
    "location": "Del Valle, Travis County, Texas, USA",
    "what": "Office and manufacturing space; a three-story building is planned [1].",
-   "latest": "$8.2M expansion and new hires (Feb 2026) [2]",
+   "latest": "Texas awarded Neuralink a $5,842,037 semiconductor grant on Dec 10, 2026, for a Del Valle manufacturing and research facility. The grant supports a planned investment of more than $100 million and 50 jobs; an opening date was not announced [3]. Earlier: $8.2M expansion and new hires (Feb 2026) [2]",
    "sources": [
     {
      "label": "Wikipedia: Neuralink",
@@ -1745,12 +1947,18 @@
     {
      "label": "Austin American-Statesman: Neuralink $8.2M expansion (Feb 27 2026)",
      "url": "https://www.statesman.com/business/article/austin-neuralink-renovations-new-hires-21362695.php"
+    },
+    {
+     "label": "Community Impact: Texas awards Neuralink a $5.84M Del Valle grant (Dec 10 2026)",
+     "url": "https://communityimpact.com/east-austin/business/texas-awards-neuralink-nearly-6m-grant-for-del-valle-semiconductor-facility/"
     }
    ],
    "categories": [
     "campus"
    ],
-   "charts": []
+   "charts": [],
+   "employees": "50 new jobs expected from the semiconductor project (grant announcement, not current headcount) [3]",
+   "capacity": "More than $100 million planned investment for the semiconductor facility [3]"
   },
   {
    "id": "boring-vegas",
@@ -1761,21 +1969,37 @@
    "lng": -115.1502,
    "location": "Las Vegas Convention Center and Strip resorts, Las Vegas, Nevada, USA",
    "what": "Underground loop carrying passengers in Tesla vehicles.",
-   "capacity": "13 stations active (Nov 2026) [1]; Clark County has approved 68 miles and 104 stations; 4M+ passengers by May 2026 [3]",
+   "capacity": "Operator project page lists 13 active stations and says more than 4 million passengers through 14 stations [2]. Clark County has approved 68 miles and 104 stations in one tracker; the company page says 123 stations [3]",
    "expected": "Paradise twin tunnels (2.3 mi) await county occupancy sign-off, then 14 more stations open (no date) [1]",
-   "latest": "Clark County Commission votes Dec 16, 2026 on two airport stations (T1 and T3) [1]",
+   "latest": "Prufrock-1 broke through on Dec 11, 2026, finishing its 8th tunnel. Two stations are planned when it opens, including the first on UNLV property; no opening date [4][5]. Clark County commissioners trailed the airport franchise amendment 7-0 from Dec 15 to the Dec 16 zoning meeting [6]. As of this refresh, the county Legistar record for the Dec 16 use permit UC-26-0702 still shows no posted action, and minutes are not available [7]. Airport tunnel stations are not treated as approved. 4744 Paradise Road remains listed by the operator as opening soon.",
    "sources": [
     {
      "label": "Vegas Daily Drop: Loop news issue 5 (Dec 2 2026)",
      "url": "https://vegasdailydrop.com/news/loop-city-development-issue-5/"
     },
     {
-     "label": "The Boring Company: Vegas Loop",
+     "label": "The Boring Company: Vegas Loop (checked Dec 21 2026)",
      "url": "https://boringcompany.com/projects/las-vegas-loop"
     },
     {
      "label": "Tesorb: Vegas Loop tracker (May 2026)",
      "url": "https://tesorb.com/vegas-loop-tracker/"
+    },
+    {
+     "label": "TeslaNorth: Vegas Loop UNLV campus tunnel (Dec 12 2026)",
+     "url": "https://teslanorth.com/2026/12/12/boring-company-vegas-loop-unlv-campus-tunnel/"
+    },
+    {
+     "label": "Teslarati: Boring Company finishes the UNLV tunnel (Dec 12 2026)",
+     "url": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/"
+    },
+    {
+     "label": "Vegas Daily Drop: airport vote record still not posted (Dec 18 2026)",
+     "url": "https://vegasdailydrop.com/news/vegas-loop-stations-open-airport-vote-ces-hours-dec-2026/"
+    },
+    {
+     "label": "Clark County Legistar: Dec 16 zoning meeting, UC-26-0702 action not available",
+     "url": "https://clark.legistar.com/MeetingDetail.aspx?LEGID=3044&GID=758&G=7F62DBDE-FA05-4B1F-A47E-705D1A1B69D7"
     }
    ],
    "categories": [
@@ -1815,7 +2039,7 @@
    "location": "Nashville International Airport (BNA) to downtown Broadway, Tennessee, USA",
    "what": "Planned tunnel network, about 25 miles; BNA to Broadway in about 10 minutes [1].",
    "capacity": "40+ stations in planning and design [1]",
-   "latest": "Two tunnel boring machines tunneling; a third mobilized on the airport alignment (Dec 1, 2026) [2]",
+   "latest": "Two tunnel boring machines tunneling; a third mobilized on the airport alignment (Dec 1, 2026) [2]. The Dec 17 monitoring report filed with the state no longer discloses where the machines are [3]. No new footage total was published.",
    "flags": [
     "Marker placed mid-route; alignment not final"
    ],
@@ -1827,12 +2051,164 @@
     {
      "label": "Vegas Daily Drop: Loop news issue 5 (Dec 2 2026)",
      "url": "https://vegasdailydrop.com/news/loop-city-development-issue-5/"
+    },
+    {
+     "label": "Nashville Business Journal: latest monitoring report omits machine locations (Dec 17 2026)",
+     "url": "https://www.bizjournals.com/nashville/news/2026/12/17/boring-co-tn-tunnel-reports.html"
     }
    ],
    "categories": [
     "loop"
    ],
    "charts": []
+  },
+  {
+   "id": "tesla-fortbend-solar",
+   "name": "Tesla solar-cell factory (Fort Bend County)",
+   "company": "Tesla",
+   "status": "construction",
+   "statusNote": "Tesla says construction began in 2026",
+   "lat": 29.416436,
+   "lng": -95.709608,
+   "approx": true,
+   "location": "Near FM 1994 and FM 762, Fort Bend County, Texas, USA (Needville / Richmond area)",
+   "what": "Planned solar-cell and module factory, called Project Crystal Sun in local reporting. Annual capacity not disclosed.",
+   "opened": "Tesla's Dec 19, 2026 Texas report says construction began in 2026 [1]",
+   "land": "About 1,345 acres purchased; the earlier proposal described a larger reinvestment zone [2]",
+   "employees": "About 9,712 by 2033 (project projection, not current jobs) [1]",
+   "capacity": "Not disclosed. The $10.1 billion figure is planned investment, not output [1]",
+   "latest": "A Fort Bend County site civil permit for the Tesla Solar Factory at FM 1994 Road, Richmond, was approved Dec 7, 2026 [3]. Tesla's Dec 19 report confirms construction started in 2026 [1].",
+   "flags": [
+    "Coordinates approximate",
+    "Capacity not disclosed",
+    "Job figure is a 2033 projection"
+   ],
+   "sources": [
+    {
+     "label": "Drive Tesla: Tesla in Texas report, Fort Bend solar plant (Dec 20 2026)",
+     "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
+    },
+    {
+     "label": "Community Impact: Tesla purchases Fort Bend land (Dec 11 2026)",
+     "url": "https://communityimpact.com/sugar-land-missouri-city/business/tesla-purchases-land-in-fort-bend-county-posts-job-openings/"
+    },
+    {
+     "label": "Fort Bend County Fire Marshal: site civil permit 2026-3162 approved Dec 7 2026",
+     "url": "https://www.fbcfmopermits.com/public/permits/details/6afde52a1f2566e87f5edd89"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "charts": [
+    "teslaDeliveries"
+   ]
+  },
+  {
+   "id": "tesla-hutto",
+   "name": "Tesla battery recycling (Hutto)",
+   "company": "Tesla",
+   "status": "operating",
+   "lat": 30.5427,
+   "lng": -97.5467,
+   "approx": true,
+   "location": "Hutto, Williamson County, Texas, USA",
+   "what": "Battery recycling listed by Tesla in its Dec 19, 2026 Texas report as part of the current Texas footprint.",
+   "capacity": "Not disclosed",
+   "employees": "Not disclosed",
+   "latest": "Tesla's Dec 19 Texas report lists a battery recycling facility in Hutto among current operations [1]. Throughput and headcount were not disclosed.",
+   "flags": [
+    "Coordinates approximate (town level)",
+    "Capacity not disclosed"
+   ],
+   "sources": [
+    {
+     "label": "GetTesla: Tesla Texas report lists Hutto battery recycling (Dec 20 2026)",
+     "url": "https://gettesla.com/articles/tesla-details-25b-texas-footprint-25-000-jobs-and-three-new-factories"
+    },
+    {
+     "label": "TeslaNorth: Tesla Hutto facility (Jan 5 2024)",
+     "url": "https://teslanorth.com/2024/01/05/tesla-austin-hutto-facility/"
+    }
+   ],
+   "categories": [
+    "battery"
+   ],
+   "charts": [
+    "teslaDeliveries"
+   ]
+  },
+  {
+   "id": "spacex-starbase-louisiana",
+   "name": "Starbase Louisiana (Pecan Island)",
+   "company": "SpaceX",
+   "status": "planned",
+   "statusNote": "Permitting; construction expected 2027",
+   "lat": 29.652,
+   "lng": -92.427,
+   "approx": true,
+   "location": "Pecan Island, Vermilion Parish, Louisiana, USA",
+   "what": "Planned Starship launch campus. Louisiana Economic Development says full buildout would include five launch complexes with two pads each.",
+   "opened": "Announced Aug 25, 2026 [1]",
+   "land": "About 125,000 acres; SpaceX president said the industrial footprint is expected to occupy less than 5% [1][2]",
+   "employees": "3,000 direct jobs over 10 years (state projection) [1]",
+   "capacity": "Thousands of launches a year at full buildout (state description, not a license) [1]",
+   "latest": "At a Dec 16, 2026 town hall, SpaceX president Gwynne Shotwell said waterway permits are expected in February 2027, construction is expected to begin in 2027, and the first Starship launch is targeted for 2029, depending on permits [2]. The project is still in permitting.",
+   "flags": [
+    "Coordinates approximate (Pecan Island)",
+    "Launch cadence is a plan, not a permit"
+   ],
+   "sources": [
+    {
+     "label": "Louisiana Economic Development: $100B Starbase Louisiana campus (Aug 25 2026)",
+     "url": "https://www.opportunitylouisiana.gov/news/spacex-launches-new-era-of-commercial-spaceflight-with-100-billion-louisiana-campus"
+    },
+    {
+     "label": "KPLC: Shotwell and Landry town hall on Starbase Louisiana permits (Dec 16 2026)",
+     "url": "https://www.kplctv.com/2026/12/16/spacex-president-gov-landry-discuss-permits-coastal-access-kaplan-town-hall/"
+    }
+   ],
+   "categories": [
+    "launch"
+   ],
+   "charts": [
+    "spacexLaunches"
+   ]
+  },
+  {
+   "id": "boring-sanantonio",
+   "name": "Morgan's Inclusion Tunnel (San Antonio)",
+   "company": "The Boring Company",
+   "status": "construction",
+   "lat": 29.5391,
+   "lng": -98.3926,
+   "approx": true,
+   "location": "Morgan's Wonderland, 5223 David Edwards Dr, San Antonio, Texas, USA",
+   "what": "Nearly mile-long tunnel linking Morgan's Hotel and Morgan's Wonderland, with stops at Morgan's Wonder Care and the Multi-Assistance Center. Morgan's will own and operate it.",
+   "opened": "Prufrock-5 began excavation in November 2026 [2]",
+   "capacity": "Not disclosed",
+   "latest": "The Boring Company lists the tunnel as under construction [1]. On Dec 13 the company showed Prufrock-5 mining in San Antonio, operated from Bastrop [3]. Cost not disclosed.",
+   "flags": [
+    "Coordinates approximate (campus)",
+    "Route not drawn"
+   ],
+   "sources": [
+    {
+     "label": "The Boring Company: Morgan's Inclusion Tunnel",
+     "url": "https://boringcompany.com/projects/morgans-inclusion-tunnel"
+    },
+    {
+     "label": "San Antonio Express-News: drilling begins (Nov 11 2026)",
+     "url": "https://www.expressnews.com/business/article/boring-co-morgans-wonderland-tunnel-san-antonio-22521658.php"
+    },
+    {
+     "label": "TeslaNorth: one engineer, San Antonio and Las Vegas (Dec 13 2026)",
+     "url": "https://teslanorth.com/2026/12/13/boring-company-one-engineer-two-tunnels-san-antonio-las-vegas/"
+    }
+   ],
+   "categories": [
+    "loop"
+   ]
   }
  ],
  "tunnels": [
@@ -2647,7 +3023,7 @@
    "status": "construction",
    "statusNote": "Built; awaiting county occupancy sign-off, no opening date",
    "length": "2.3 miles each, twin tunnels [1][2]",
-   "what": "Westgate to a station at 4744 Paradise Rd opposite the Thomas & Mack Center (UNLV); 14 more stations open with it, incl. Virgin Hotels and Hughes Center [1][3]. Airport-grounds stations depend on a Clark County vote (Dec 16, 2026) [3].",
+   "what": "Westgate to a station at 4744 Paradise Rd opposite the Thomas & Mack Center (UNLV); more stations are listed to open with it [1][3]. The operator still lists 4744 Paradise (by UNLV) as opening soon [6]. A temporary certificate of occupancy was reported approved, which is not a public opening [5].",
    "geometryBasis": "APPROXIMATE: drawn along Paradise Road (TBC compared the trip with a surface drive along Paradise Road [4]); exact underground alignment not published",
    "approx": true,
    "lines": [
@@ -3310,6 +3686,14 @@
     {
      "label": "The Boring Company on X: Vegas Loop vs surface drive along Paradise Road (Nov 27 2026)",
      "url": "https://x.com/boringcompany/status/2126390623947444572"
+    },
+    {
+     "label": "Vegas Daily Drop: Paradise station still opening soon (Dec 18 2026)",
+     "url": "https://vegasdailydrop.com/news/vegas-loop-stations-open-airport-vote-ces-hours-dec-2026/"
+    },
+    {
+     "label": "The Boring Company: Vegas Loop, 4744 Paradise listed opening soon",
+     "url": "https://boringcompany.com/projects/las-vegas-loop"
     }
    ]
   },
@@ -6586,6 +6970,59 @@
      "url": "https://tesorb.com/boring-company-project-tracker/"
     }
    ]
+  },
+  {
+   "id": "vegas-unlv",
+   "name": "UNLV campus tunnel (Prufrock-1's 8th)",
+   "city": "Las Vegas, NV",
+   "status": "construction",
+   "statusNote": "Bore complete; not open",
+   "length": "not disclosed",
+   "what": "Prufrock-1 finished its 8th Vegas tunnel, with a breakthrough video on Dec 11, 2026. The Boring Company says the tunnel will add two stations when it opens, including the first station on UNLV property. No opening date. The second station was not named, so no route line is drawn [1][2].",
+   "geometryBasis": "APPROXIMATE point only. Teslarati, citing the Las Vegas Review-Journal, places the campus station on the western edge of the Thomas & Mack Center parking lot [2]. The pin is the Thomas & Mack Center building from OpenStreetMap, not a surveyed station or tunnel alignment [3]. The unnamed second station is not mapped.",
+   "approx": true,
+   "point": [
+    -115.1442662,
+    36.104923
+   ],
+   "sources": [
+    {
+     "label": "TeslaNorth: Vegas Loop UNLV campus tunnel (Dec 12 2026)",
+     "url": "https://teslanorth.com/2026/12/12/boring-company-vegas-loop-unlv-campus-tunnel/"
+    },
+    {
+     "label": "Teslarati: Boring Company finishes the UNLV tunnel (Dec 12 2026)",
+     "url": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/"
+    },
+    {
+     "label": "OpenStreetMap: Thomas & Mack Center (way 27146787)",
+     "url": "https://www.openstreetmap.org/way/27146787"
+    }
+   ]
+  },
+  {
+   "id": "sanantonio-morgans",
+   "name": "Morgan's Inclusion Tunnel",
+   "city": "San Antonio, TX",
+   "status": "construction",
+   "length": "Nearly 1 mile [1]",
+   "what": "Connects Morgan's Hotel and Morgan's Wonderland, with stops at Morgan's Wonder Care and the Multi-Assistance Center. Prufrock-5 is mining. No published alignment, so the tunnel is shown as a point at the campus [1][2].",
+   "geometryBasis": "APPROXIMATE point only, at Morgan's Wonderland. No route geometry published.",
+   "approx": true,
+   "point": [
+    -98.3926,
+    29.5391
+   ],
+   "sources": [
+    {
+     "label": "The Boring Company: Morgan's Inclusion Tunnel",
+     "url": "https://boringcompany.com/projects/morgans-inclusion-tunnel"
+    },
+    {
+     "label": "San Antonio Express-News: drilling begins (Nov 11 2026)",
+     "url": "https://www.expressnews.com/business/article/boring-co-morgans-wonderland-tunnel-san-antonio-22521658.php"
+    }
+   ]
   }
  ],
  "tunnelsNotDrawn": [
@@ -6778,6 +7215,24 @@
    "system": "Dubai Loop",
    "approx": true,
    "source": "https://www.plaidcars.com/dubai-autonomy/dubai-loop/"
+  },
+  {
+   "name": "UNLV on-campus station (Thomas & Mack parking lot) – bore complete, not open",
+   "lat": 36.104923,
+   "lng": -115.1442662,
+   "status": "construction",
+   "system": "Vegas Loop",
+   "approx": true,
+   "source": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/"
+  },
+  {
+   "name": "Morgan's Wonderland (Inclusion Tunnel) – under construction",
+   "lat": 29.5391,
+   "lng": -98.3926,
+   "status": "construction",
+   "system": "Morgan's Inclusion Tunnel",
+   "approx": true,
+   "source": "https://boringcompany.com/projects/morgans-inclusion-tunnel"
   }
  ],
  "charts": {
@@ -7035,11 +7490,11 @@
       98,
       138,
       170,
-      130
+      137
      ]
     }
    ],
-   "note": "2020–2024 from SpaceX tallies compiled by Sawyer Merritt; 2025 = 165 Falcon 9 + 5 Starship (SpaceNews); 2026 through Dec 10 from Pad Zero (Launch Library 2).",
+   "note": "2020–2024 from SpaceX tallies compiled by Sawyer Merritt; 2025 = 165 Falcon 9 + 5 Starship (SpaceNews). 2026 is year-to-date through Dec 19 EST: 137 orbital launch attempts, all successful (The Space Road, updated Dec 21) — 132 Falcon 9, 3 Falcon Heavy and 2 Starship. NovΔ mAInd counts 139 launches as of Dec 21 because it includes 4 Starship flights; this bar follows the orbital-only count used last week. Starship Flight 16 had not flown when the file was updated. Suborbital Starship flights are not included.",
    "sources": [
     {
      "label": "Sawyer Merritt on X: SpaceX launches by year (Dec 2025)",
@@ -7050,9 +7505,16 @@
      "url": "https://archive.ph/2026.01.04-042406/https://spacenews.com/spacex-china-drive-new-record-for-orbital-launches-in-2025/"
     },
     {
-     "label": "Pad Zero: SpaceX launches in 2026 (to Dec 10)",
-     "url": "https://padzero.space/launches/year/2026/"
+     "label": "The Space Road: SpaceX launches in 2026 (137 through Dec 19 EST)",
+     "url": "https://thespaceroad.com/launches/2026/spacex/"
+    },
+    {
+     "label": "NovΔ mAInd: SpaceX launches in 2026 (139 as of Dec 21, includes 4 Starship)",
+     "url": "https://nova-maind.com/launches/operator/spacex"
     }
+   ],
+   "flags": [
+    "2026 bar is year-to-date through Dec 19 EST"
    ]
   },
   "starlinkSubsM": {
@@ -7092,7 +7554,7 @@
      ]
     }
    ],
-   "note": "Milestones announced by Starlink (compiled on X); 13.6M at Sep 30, 2026 reached the public through secondary reports, not a SpaceX release. Month boundaries approximate.",
+   "note": "Milestones announced by Starlink (compiled on X); 13.6M at Sep 30, 2026 reached the public through secondary reports, not a SpaceX release. Month boundaries approximate. Advanced Television (Dec 3, 2026) again reports 13.6 million customers and does not give a later as-of date, so no newer point was added.",
    "flags": [
     "Sep 2026 figure via secondary reports"
    ],
@@ -7108,6 +7570,10 @@
     {
      "label": "Starlink News: 13.6M subscriptions at Q3 2026 (Nov 15 2026)",
      "url": "https://starlink-news.com/2026/11/15/starlink-hits-13-6m-subscriptions-11100-satellites/"
+    },
+    {
+     "label": "Advanced Television: Starlink reports 13.6m customers (Dec 3 2026)",
+     "url": "https://www.advanced-television.com/2026/12/03/starlink-reports-13-6m-customers/"
     }
    ]
   },
@@ -7121,7 +7587,9 @@
     "Jan 2024",
     "Jan 2025",
     "Jan 2026",
-    "Nov 28 2026"
+    "Nov 28 2026",
+    "Dec 14 2026",
+    "Dec 21 2026"
    ],
    "series": [
     {
@@ -7132,11 +7600,13 @@
       5200,
       6693,
       9200,
-      11174
+      11174,
+      11096,
+      11079
      ]
     }
    ],
-   "note": "13,122 launched and 11,174 working as of Nov 28, 2026 (Jonathan McDowell via AeroCorner).",
+   "note": "Through Nov 28, 2026: 13,122 launched and 11,174 working (Jonathan McDowell via AeroCorner). Dec 14 and Dec 21, 2026 are third-party Orbinauts tracker counts. Dec 21: 11,137 in orbit, of which 11,079 are listed active. The working series uses the active count. In-orbit and active are different counts, and trackers differ.",
    "sources": [
     {
      "label": "AeroCorner: Starlink count from McDowell data (Nov 29 2026)",
@@ -7145,7 +7615,18 @@
     {
      "label": "Wikipedia: Starlink",
      "url": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Orbinauts: Starlink tracker (third-party counts, Dec 14 and Dec 21 2026)",
+     "url": "https://orbinauts.com/satellites/starlink"
+    },
+    {
+     "label": "Orbinauts: Starlink tracker (third-party count, Dec 21 2026)",
+     "url": "https://orbinauts.com/satellites/starlink"
     }
+   ],
+   "flags": [
+    "Dec 14 and Dec 21 figures are third-party tracker counts, not a SpaceX release"
    ]
   },
   "colossusGPUs": {
@@ -7283,26 +7764,16 @@
    "sort": "2026-12-12",
    "project": "First personal Cybercab deliveries (Texas)",
    "company": "Tesla",
-   "basis": "Tesla plan",
+   "basis": "Tesla plan. Paperwork and wiring instructions reported; no confirmed customer handover as of Dec 21",
    "siteId": "tesla-cybercab-tx",
    "sources": [
     {
-     "label": "Tesla News Wire: Giga Texas tracker (Dec 6 2026)",
+     "label": "Tesla News Wire: Giga Texas tracker (updated Dec 16 2026)",
      "url": "https://teslanewswire.com/giga-texas-tracker"
-    }
-   ]
-  },
-  {
-   "date": "NET Dec 16, 2026",
-   "sort": "2026-12-16",
-   "project": "Starship Flight 16 from Starbase",
-   "company": "SpaceX",
-   "basis": "FAA window; no SpaceX date",
-   "siteId": "spacex-starbase-pads",
-   "sources": [
+    },
     {
-     "label": "The Space Road: Flight 16 FAA window Dec 16–22",
-     "url": "https://thespaceroad.com/launches/starship-flight-16/"
+     "label": "Tesla Mag: wiring instructions, delivery not confirmed (Dec 21 2026)",
+     "url": "https://www.tesla-mag.com/cybercab-premier-client-austin-virement-livraison-noel/"
     }
    ]
   },
@@ -7311,12 +7782,16 @@
    "sort": "2026-12-16",
    "project": "Clark County vote on Vegas Loop airport stations",
    "company": "The Boring Company",
-   "basis": "Scheduled vote",
+   "basis": "Hearing held; county written action still not posted on Legistar at refresh time",
    "siteId": "boring-vegas",
    "sources": [
     {
-     "label": "Vegas Daily Drop: Loop news issue 5 (Dec 2 2026)",
-     "url": "https://vegasdailydrop.com/news/loop-city-development-issue-5/"
+     "label": "Clark County Legistar: Dec 16 zoning meeting",
+     "url": "https://clark.legistar.com/MeetingDetail.aspx?LEGID=3044&GID=758&G=7F62DBDE-FA05-4B1F-A47E-705D1A1B69D7"
+    },
+    {
+     "label": "Vegas Daily Drop: airport vote record still not posted (Dec 18 2026)",
+     "url": "https://vegasdailydrop.com/news/vegas-loop-stations-open-airport-vote-ces-hours-dec-2026/"
     }
    ]
   },
@@ -7325,7 +7800,7 @@
    "sort": "2026-12-20",
    "project": "Spam data center online, Southaven",
    "company": "xAI / SpaceXSI",
-   "basis": "Musk target",
+   "basis": "Musk target for December; no confirmation found that it is online",
    "siteId": "xai-gunrange-spam",
    "sources": [
     {
@@ -7335,16 +7810,52 @@
    ]
   },
   {
-   "date": "~Dec 24, 2026",
+   "date": "Dec 21, 2026",
+   "sort": "2026-12-21",
+   "project": "Starship Flight 16 from Starbase",
+   "company": "SpaceX",
+   "basis": "SpaceX target after the Dec 20 scrub; backup Dec 22; not yet flown at refresh time",
+   "siteId": "spacex-starbase-pads",
+   "sources": [
+    {
+     "label": "SpaceX: Starship Flight 16",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "label": "Spaceflight Now: Flight 16 scrubbed Dec 20",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    }
+   ]
+  },
+  {
+   "date": "Dec 23, 2026",
+   "sort": "2026-12-23",
+   "project": "Starlink Group 15-21 from Vandenberg",
+   "company": "SpaceX",
+   "basis": "Postponed from Dec 20; 27 satellites",
+   "siteId": "spacex-slc4e",
+   "sources": [
+    {
+     "label": "Noozhawk: Starlink launch delayed to Dec 23 (Dec 19 2026)",
+     "url": "https://www.noozhawk.com/vandenbergs-next-mission-spacex-rocket-launch-with-starlink-satellites/"
+    }
+   ]
+  },
+  {
+   "date": "Dec 24, 2026, 5 p.m.",
    "sort": "2026-12-24",
    "project": "Colossus 3 appeal window closes",
    "company": "xAI / SpaceXSI",
-   "basis": "15-day appeal rule",
+   "basis": "County appeal deadline. KTAR said an appeal was expected Dec 23; filing not confirmed",
    "siteId": "xai-colossus3",
    "sources": [
     {
-     "label": "FourWeekMBA: vote details, acreage, appeal window (Dec 10 2026)",
-     "url": "https://fourweekmba.com/ai-spacex-wins-7-2-vote-as-71-of-speakers-urge-no-or-a-delay/"
+     "label": "Cochise County: SU26-22 appeal deadline",
+     "url": "https://cochise.az.gov/1014/Data-Centers/"
+    },
+    {
+     "label": "KTAR: opponents plan to appeal (Dec 16 2026)",
+     "url": "https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned"
     }
    ]
   },
@@ -7364,15 +7875,93 @@
   },
   {
    "date": "Jan 2027",
-   "sort": "2027-01-15",
-   "project": "First Starship launch from Florida (LC-39A)",
+   "sort": "2027-01-01",
+   "project": "Bastrop parking garage and amenity building start",
    "company": "SpaceX",
-   "basis": "Musk statement; best case Feb 4 per Starship Desk",
+   "basis": "TDLR filing estimate, not a groundbreaking confirmation",
+   "siteId": "spacex-bastrop-starlink",
+   "sources": [
+    {
+     "label": "Bastropia: $60M Bastrop garage filing (Dec 20 2026)",
+     "url": "https://bastropia.com/news/spacex-bastrop-60m-parking-garage-amenity-hub-fm-1209-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "date": "Jan 11–Feb 11, 2027",
+   "sort": "2027-01-11",
+   "project": "Giga Berlin north-site prep: public review, then objections",
+   "company": "Tesla",
+   "basis": "Filing G-30-2026-140; review covers site preparation, not hall construction",
+   "siteId": "tesla-berlin-cybercab",
+   "sources": [
+    {
+     "label": "TeslaNorth: Giga Berlin north-site permit open for review (Dec 10 2026)",
+     "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/"
+    },
+    {
+     "label": "Der Spiegel: second partial permit filing planned for December (Dec 20 2026)",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6"
+    }
+   ]
+  },
+  {
+   "date": "January 2027",
+   "sort": "2027-01-20",
+   "project": "Booster 24 static fire at LC-39A",
+   "company": "SpaceX",
+   "basis": "SpaceX: planned static fire in January after engine installation",
    "siteId": "spacex-lc39a",
    "sources": [
     {
-     "label": "Starship Desk: Florida sites (Dec 10 2026)",
-     "url": "https://starshipdesk.com/florida/"
+     "label": "Space.com: SpaceX statement on January static fire (Dec 20 2026)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    }
+   ]
+  },
+  {
+   "date": "End of Jan 2027",
+   "sort": "2027-01-31",
+   "project": "64-ft noise wall around the Southaven gas-turbine plant",
+   "company": "xAI / SpaceXSI",
+   "basis": "Southaven mayor Darren Musselwhite; the Dec 14 article says 'by the end of January'",
+   "siteId": "xai-southaven",
+   "sources": [
+    {
+     "label": "The AI Insider: 64-foot Southaven noise wall (Dec 14 2026)",
+     "url": "https://theaiinsider.tech/2026/12/14/spacex-to-build-64-foot-wall-around-power-plant-for-its-colossus-ai-data-centers/"
+    }
+   ]
+  },
+  {
+   "date": "Feb 2027",
+   "sort": "2027-02-01",
+   "project": "Starbase Louisiana waterway permits expected",
+   "company": "SpaceX",
+   "basis": "SpaceX president Gwynne Shotwell, Dec 16 town hall",
+   "siteId": "spacex-starbase-louisiana",
+   "sources": [
+    {
+     "label": "KPLC: Shotwell expects waterway permits in February 2027 (Dec 16 2026)",
+     "url": "https://www.kplctv.com/2026/12/16/spacex-president-gov-landry-discuss-permits-coastal-access-kaplan-town-hall/"
+    }
+   ]
+  },
+  {
+   "date": "Early 2027",
+   "sort": "2027-02-15",
+   "project": "First Starship launch from Florida (LC-39A)",
+   "company": "SpaceX",
+   "basis": "No SpaceX launch date. Booster 24 completed a partial tanking test Dec 18; static fire planned for January; NASASpaceflight puts a first launch around February 2027",
+   "siteId": "spacex-lc39a",
+   "sources": [
+    {
+     "label": "NASASpaceflight: Booster 24 tanking test at 39A (Dec 19 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+    },
+    {
+     "label": "Space.com: first Florida tanking test (Dec 20 2026)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
     }
    ]
   },
@@ -7433,16 +8022,48 @@
    ]
   },
   {
+   "date": "Mid-2027",
+   "sort": "2027-06-15",
+   "project": "Giga Berlin battery cell production start",
+   "company": "Tesla",
+   "basis": "Plant manager target",
+   "siteId": "tesla-berlin",
+   "sources": [
+    {
+     "label": "dpa via Yahoo: cell production around mid-2027 (Dec 20 2026)",
+     "url": "https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html"
+    }
+   ]
+  },
+  {
    "date": "Jun–Jul 2027",
    "sort": "2027-06-30",
    "project": "Cybertruck line converted for Cybercab at Giga Texas",
    "company": "Tesla",
-   "basis": "Musk; since hedged",
+   "basis": "Musk on X, via CNBC (Nov 6): around mid-2027 to make room for Cybercab; later hedged",
    "siteId": "tesla-cybercab-tx",
    "sources": [
     {
      "label": "Tesla News Wire: Giga Texas tracker (Dec 6 2026)",
      "url": "https://teslanewswire.com/giga-texas-tracker"
+    },
+    {
+     "label": "CNBC: Musk says Cybertruck winds down around mid-2027 (Nov 6 2026)",
+     "url": "https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html"
+    }
+   ]
+  },
+  {
+   "date": "2027",
+   "sort": "2027-07-01",
+   "project": "Commission equipment at the Austin chip research fab",
+   "company": "Tesla",
+   "basis": "Tesla Texas report; setup milestone, not commercial production",
+   "siteId": "tesla-terafab-research",
+   "sources": [
+    {
+     "label": "TeslaNorth: chip fab commissioning in 2027 (Dec 20 2026)",
+     "url": "https://teslanorth.com/2026/12/20/tesla-25-billion-texas-spending-factories/"
     }
    ]
   },
@@ -7517,6 +8138,20 @@
    ]
   },
   {
+   "date": "Late 2027",
+   "sort": "2027-11-30",
+   "project": "Morgan's Inclusion Tunnel opening target",
+   "company": "The Boring Company",
+   "basis": "Express-News: scheduled to open late next year; company page gives no date",
+   "siteId": "boring-sanantonio",
+   "sources": [
+    {
+     "label": "San Antonio Express-News: tunnel scheduled to open late 2027 (Nov 11 2026)",
+     "url": "https://www.expressnews.com/business/article/boring-co-morgans-wonderland-tunnel-san-antonio-22521658.php"
+    }
+   ]
+  },
+  {
    "date": "End 2027",
    "sort": "2027-12-31",
    "project": "First AI1 satellites; 1 GW/yr orbital compute",
@@ -7557,15 +8192,432 @@
      "url": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"
     }
    ]
+  },
+  {
+   "date": "2029",
+   "sort": "2029-03-01",
+   "project": "Fort Bend solar factory commercial operation target",
+   "company": "Tesla",
+   "basis": "Incentive application target, not a Tesla production confirmation",
+   "siteId": "tesla-fortbend-solar",
+   "sources": [
+    {
+     "label": "Drive Tesla: Fort Bend solar plant, 9,712 jobs by 2033 (Dec 20 2026)",
+     "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
+    }
+   ]
+  },
+  {
+   "date": "2029",
+   "sort": "2029-06-01",
+   "project": "First Starship launch from Starbase Louisiana",
+   "company": "SpaceX",
+   "basis": "Target, depends on permits and construction",
+   "siteId": "spacex-starbase-louisiana",
+   "sources": [
+    {
+     "label": "Louisiana Economic Development: first launch targeted as soon as 2029 (Aug 25 2026)",
+     "url": "https://www.opportunitylouisiana.gov/news/spacex-launches-new-era-of-commercial-spaceflight-with-100-billion-louisiana-campus"
+    }
+   ]
   }
  ],
  "news": [
+  {
+   "date": "2026-12-21",
+   "title": "Starship Flight 16 still pending after the Dec 20 scrub",
+   "siteId": "spacex-starbase-pads",
+   "status": "Verified",
+   "detail": "SpaceX scrubbed the Dec 20 attempt after a significant leak in the ground-side propellant system. The company is targeting Dec 21, window opening 3:00 p.m. CT, with Dec 22 as backup and Jan 4 if both slip. The flight had not launched when this file was updated. Ship 43 and Booster 23 are the Flight 16 stack. The plan is 24 Starlink V3 satellites and a catch of both stages.",
+   "sources": [
+    {
+     "label": "SpaceX: Starship Flight 16",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "label": "Spaceflight Now: propellant leak scrub (Dec 20 2026)",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Starlink tracker: 11,137 in orbit, 11,079 active",
+   "siteId": "spacex-redmond",
+   "status": "Verified",
+   "detail": "Third-party Orbinauts count as of Dec 21, 2026, not a SpaceX release. Active means listed working by Jonathan McDowell. The count is lower than the Dec 14 tracker figures of 11,154 in orbit and 11,096 active.",
+   "sources": [
+    {
+     "label": "Orbinauts: Starlink tracker (Dec 21 2026)",
+     "url": "https://orbinauts.com/satellites/starlink"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "SpaceX 2026 orbital launch count: 137 attempts, all successful",
+   "siteId": null,
+   "status": "Verified",
+   "detail": "The Space Road counts 137 orbital attempts through Dec 19 EST: 132 Falcon 9, 3 Falcon Heavy and 2 Starship, all successful. NovΔ mAInd counts 139 as of Dec 21 because it includes 4 Starship flights. This refresh keeps the orbital-only count. The most recent listed success is Amazon Leo LF-04 on Dec 19. Flight 16 is not in either completed count.",
+   "sources": [
+    {
+     "label": "The Space Road: SpaceX launches in 2026",
+     "url": "https://thespaceroad.com/launches/2026/spacex/"
+    },
+    {
+     "label": "NovΔ mAInd: SpaceX launches in 2026",
+     "url": "https://nova-maind.com/launches/operator/spacex"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Giga Berlin plant manager: thousands more workers for the Cybercab hall",
+   "siteId": "tesla-berlin-cybercab",
+   "status": "Verified",
+   "detail": "André Thierig told dpa the Grünheide plant employs about 13,000 people and that a substantial four-digit number of additional employees will be needed. The exact hiring figure is not known. The €3 billion hall could eventually build up to 1 million Cybercabs a year. Site preparation is expected in Q1 2027 and production in 2029. Tesla intends to file the second partial permit in December.",
+   "sources": [
+    {
+     "label": "dpa via Yahoo (Dec 20 2026)",
+     "url": "https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html"
+    },
+    {
+     "label": "Der Spiegel (Dec 20 2026)",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Tesla: about $25 billion spent in Texas since 2020",
+   "siteId": "tesla-texas",
+   "status": "Verified",
+   "detail": "Tesla's Dec 19 Texas report, as reported by Drive Tesla, says the company has spent about $25 billion in Texas since 2020 and employs 25,106 people there. It says construction began in 2026 on a $10.1 billion Fort Bend solar-cell plant, an $8 billion Austin chip research fab, and an Optimus factory. Statewide employment is not a Giga Texas headcount.",
+   "sources": [
+    {
+     "label": "Drive Tesla (Dec 20 2026)",
+     "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
+    },
+    {
+     "label": "TeslaNorth (Dec 20 2026)",
+     "url": "https://teslanorth.com/2026/12/20/tesla-25-billion-texas-spending-factories/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Booster 24 completes a partial tanking test at LC-39A",
+   "siteId": "spacex-lc39a",
+   "status": "Verified",
+   "detail": "Booster 24 was lifted onto LC-39A on Dec 17 and loaded with propellant on Dec 18, the first Starship tanking operation in Florida. NASASpaceflight described it as a partial test. SpaceX said the booster will return to the Gigabay for engines and a January static fire. No Florida launch date.",
+   "sources": [
+    {
+     "label": "NASASpaceflight (Dec 19 2026)",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+    },
+    {
+     "label": "Space.com (Dec 20 2026)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Neuralink posts a Telepathy user-interface demo",
+   "siteId": "neuralink-fremont",
+   "status": "Reported",
+   "detail": "DJ Seo posted a short Telepathy interface demo. NeuraBC says the video shows the system and that it is implanted in more than 30 participants. Neuralink's updates page had no new company post. The implant remains investigational. The site count stays at 35 as of Nov 25.",
+   "sources": [
+    {
+     "label": "NeuraBC (Dec 20 2026)",
+     "url": "https://www.neurabc.com/neuralink-debuts-telepathy-user-interface-enabling-mind-control-of-computer-and-phone/"
+    },
+    {
+     "label": "Neuralink updates",
+     "url": "https://neuralink.com/updates/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Clark County airport-station vote still lacks a posted written result",
+   "siteId": "boring-vegas",
+   "status": "Verified",
+   "detail": "Commissioners trailed the Vegas Loop franchise amendment from Dec 15 to the Dec 16 zoning meeting. The county Legistar page for that meeting still lists no action on use permit UC-26-0702, and minutes are not available. A third-party docket page labels the item approved; that is not treated as the county record.",
+   "sources": [
+    {
+     "label": "Clark County Legistar, Dec 16 2026 zoning meeting",
+     "url": "https://clark.legistar.com/MeetingDetail.aspx?LEGID=3044&GID=758&G=7F62DBDE-FA05-4B1F-A47E-705D1A1B69D7"
+    },
+    {
+     "label": "Vegas Daily Drop (Dec 18 2026)",
+     "url": "https://vegasdailydrop.com/news/vegas-loop-stations-open-airport-vote-ces-hours-dec-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Giga Berlin reaches 7,500 Model Ys a week",
+   "siteId": "tesla-berlin",
+   "status": "Verified",
+   "detail": "Plant manager André Thierig said the factory reached the maximum of its current expansion stage, 7,500 Model Ys a week, at the start of December. Drive Tesla reports the plant employs just under 13,000. The Q3 capacity table still lists a 375,000-a-year lower bound.",
+   "sources": [
+    {
+     "label": "Drive Tesla (Dec 17 2026)",
+     "url": "https://driveteslacanada.ca/news/giga-berlin-7500-model-y-week-maximum-capacity/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Southaven mayor: investment could double to about $40 billion",
+   "siteId": "xai-southaven",
+   "status": "Reported",
+   "detail": "Mayor Darren Musselwhite said he expects SpaceX's Southaven investment to roughly double from the January $20 billion figure to about $40 billion, with about 1,000 permanent jobs. SpaceX has not confirmed the higher figure. Permitted power capacity was not changed.",
+   "sources": [
+    {
+     "label": "DeSoto County News (Dec 17 2026)",
+     "url": "https://desotocountynews.com/mississippi-news/spacexai-southaven-investment-40-billion/"
+    },
+    {
+     "label": "Billionaires.Africa (Dec 19 2026)",
+     "url": "https://www.billionaires.africa/2026/12/19/billionaire-elon-musks-spacex-could-double-mississippi-data-center-spending-to-40-billion/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "SpaceX president: Starbase Louisiana still waiting on permits",
+   "siteId": "spacex-starbase-louisiana",
+   "status": "Verified",
+   "detail": "At a Kaplan town hall, Gwynne Shotwell said Starbase Louisiana still needs waterway, construction and FAA approvals. She expects first waterway permits in February 2027. Construction is expected in 2027 and the first launch is targeted for 2029, depending on permits.",
+   "sources": [
+    {
+     "label": "KPLC (Dec 16 2026)",
+     "url": "https://www.kplctv.com/2026/12/16/spacex-president-gov-landry-discuss-permits-coastal-access-kaplan-town-hall/"
+    },
+    {
+     "label": "Louisiana Economic Development (Aug 25 2026)",
+     "url": "https://www.opportunitylouisiana.gov/news/spacex-launches-new-era-of-commercial-spaceflight-with-100-billion-louisiana-campus"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Colossus 3 opponents say they will appeal by Dec 24",
+   "siteId": "xai-colossus3",
+   "status": "Verified",
+   "detail": "Cochise County says an appeal of the Dec 9 approval, with a $600 fee, is due by 5 p.m. on Dec 24. KTAR reported opponents expected to file on Dec 23. No filed appeal was confirmed for this refresh. A development agreement is still required before a building permit.",
+   "sources": [
+    {
+     "label": "Cochise County data centers page",
+     "url": "https://cochise.az.gov/1014/Data-Centers/"
+    },
+    {
+     "label": "KTAR (Dec 16 2026)",
+     "url": "https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "SpaceX files a $60 million Bastrop parking garage",
+   "siteId": "spacex-bastrop-starlink",
+   "status": "Verified",
+   "detail": "A Dec 16 Texas filing describes a 1.1 million sq ft garage at 858 FM 1209, estimated at $60 million, with future fitness, restaurant and clinic space. Listed dates are Jan 1, 2027 to Jan 1, 2028. Those are filing estimates.",
+   "sources": [
+    {
+     "label": "Bastropia (Dec 20 2026)",
+     "url": "https://bastropia.com/news/spacex-bastrop-60m-parking-garage-amenity-hub-fm-1209-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Cybercab buyer reports wiring instructions; no confirmed handover",
+   "siteId": "tesla-cybercab-tx",
+   "status": "Reported",
+   "detail": "An Austin buyer said he received wiring instructions and hoped for delivery within 24 to 48 hours. Tesla has not confirmed a customer handover. The Texas registry count of Cybercabs rose in December; registered vehicles are not the same as cars in service.",
+   "sources": [
+    {
+     "label": "Tesla Mag (Dec 21 2026)",
+     "url": "https://www.tesla-mag.com/cybercab-premier-client-austin-virement-livraison-noel/"
+    },
+    {
+     "label": "Tesla News Wire tracker (Dec 16 2026)",
+     "url": "https://teslanewswire.com/giga-texas-tracker"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SpaceX 2026 orbital launch count: 135 attempts, all successful",
+   "siteId": null,
+   "status": "Verified",
+   "detail": "Year-to-date through Dec 13 PST: 135 orbital attempts, 135 successful, of which 130 were Falcon 9, 3 Falcon Heavy and 2 Starship (The Space Road). NovΔ mAInd independently counts 130 Falcon 9 launches as of Dec 14, including USSF-321 on Dec 14 UTC. Suborbital Starship flights are not in this count.",
+   "sources": [
+    {
+     "label": "The Space Road: SpaceX launches in 2026 (through Dec 13 PST)",
+     "url": "https://thespaceroad.com/launches/2026/spacex/"
+    },
+    {
+     "label": "NovΔ mAInd: Falcon 9 launches in 2026 (as of Dec 14)",
+     "url": "https://nova-maind.com/launches/vehicle/falcon-9"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Starlink tracker: 11,154 in orbit, 11,096 active",
+   "siteId": "spacex-redmond",
+   "status": "Verified",
+   "detail": "Third-party tracker count from Orbinauts as of Dec 14, 2026, not a SpaceX release. Active means listed as working in Jonathan McDowell's catalog. 11,154 is every Starlink still in orbit, including inactive satellites.",
+   "sources": [
+    {
+     "label": "Orbinauts: Starlink tracker (third-party count, Dec 14 2026)",
+     "url": "https://orbinauts.com/satellites/starlink"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Southaven mayor: 64-ft noise wall by the end of January",
+   "siteId": "xai-southaven",
+   "status": "Verified",
+   "detail": "Mayor Darren Musselwhite told Fox13, via The AI Insider, that SpaceX plans a six-story, 64-foot wall around the Southaven gas-turbine plant to cut noise, expected by the end of January. Residents have sued over near-constant noise. This is separate from the NAACP Clean Air Act case already on the site.",
+   "sources": [
+    {
+     "label": "The AI Insider: 64-foot Southaven noise wall (Dec 14 2026)",
+     "url": "https://theaiinsider.tech/2026/12/14/spacex-to-build-64-foot-wall-around-power-plant-for-its-colossus-ai-data-centers/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "MIT study: Colossus 2 NOx about 19 times the controlled rate",
+   "siteId": "xai-southaven",
+   "status": "Verified",
+   "detail": "A study published Dec 8 in PNAS used NASA's TEMPO satellite on the Southaven, Mississippi plant that powers Colossus 2. Researchers estimated about 870 kg of nitrogen oxides an hour on average after February 2026, peaking at about 1,250 kg an hour in August, roughly 19 times what the turbines would release with standard emissions controls of the kind required under the March 2026 permit for 41 permanent turbines. The study does not determine whether the plant broke a permit.",
+   "sources": [
+    {
+     "label": "Billionaires.Africa: MIT TEMPO study of Colossus 2 NOx (Dec 13 2026)",
+     "url": "https://www.billionaires.africa/2026/12/13/billionaire-elon-musks-ai-data-center-emits-19-times-expected-pollution-mit-finds/"
+    },
+    {
+     "label": "The AI Insider: 64-foot Southaven noise wall (Dec 14 2026)",
+     "url": "https://theaiinsider.tech/2026/12/14/spacex-to-build-64-foot-wall-around-power-plant-for-its-colossus-ai-data-centers/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Super Heavy Booster 24 moved into the Florida Gigabay",
+   "siteId": "spacex-fl-gigabay",
+   "status": "Verified",
+   "detail": "Booster 24 arrived at Kennedy's turn basin on Dec 12 and was rolled to the Gigabay on Dec 13 for pre-launch testing ahead of a Florida Starship launch targeted for early 2027. It shipped without engines. SpaceX has not set a date. Musk wrote Dec 7 that the first Cape launch would be 'next month'; KSC Director Hughes said Dec 9 a late-January launch is possible if the next Texas flight goes well. The upper stage is expected in January.",
+   "sources": [
+    {
+     "label": "Spaceflight Now: Super Heavy Booster 24 arrives in Florida (Dec 14 2026)",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Kalshi post: about 1,000 Optimus robots a week at Fremont",
+   "siteId": "tesla-optimus-fremont",
+   "status": "Reported",
+   "detail": "Not confirmed by Tesla. Crypto Briefing cites a Kalshi post claiming about 1,000 Optimus robots a week at Fremont by mid-December 2026, cumulative production past 10,000 by the end of November, a late-December stress test at 2,000–2,500 a week, and a commercial Beta around April 2027. These figures are not entered as capacity.",
+   "sources": [
+    {
+     "label": "Crypto Briefing: Kalshi post on Optimus output (Dec 12 2026, not confirmed by Tesla)",
+     "url": "https://cryptobriefing.com/tesla-reportedly-producing-1000-optimus-robots-week/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Prufrock-1 finishes its 8th Vegas tunnel, toward UNLV",
+   "siteId": "boring-vegas",
+   "status": "Verified",
+   "detail": "Breakthrough video Dec 11. The Boring Company says the tunnel will add two stations when it opens, including the first on-campus UNLV station, and gave no opening date. The second station was not named. The campus stop is described as the western edge of the Thomas & Mack Center parking lot and is separate from 4744 Paradise Road. Mapped as an approximate point only.",
+   "sources": [
+    {
+     "label": "TeslaNorth: Vegas Loop UNLV campus tunnel (Dec 12 2026)",
+     "url": "https://teslanorth.com/2026/12/12/boring-company-vegas-loop-unlv-campus-tunnel/"
+    },
+    {
+     "label": "Teslarati: Boring Company finishes the UNLV tunnel (Dec 12 2026)",
+     "url": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Giga Berlin north-site preparation permit open for review",
+   "siteId": "tesla-berlin-cybercab",
+   "status": "Verified",
+   "detail": "Application G-30-2026-140 covers clearing and preparing the north site for a second production hall, not building the hall. Public documents run through Jan 11, 2027 and objections through Feb 11. The filing schedules site work for Q1 2027 and lists January 2029 as a planned operations start, which is not an approval. It does not assign Cybercab to the hall. Tesla's October description of a roughly 536,000 m² hall, and the state's 500,000-to-1-million vehicle and 50-to-100 GWh cell plan figures, are plans, not current output.",
+   "sources": [
+    {
+     "label": "TeslaNorth: Giga Berlin north-site permit open for review (Dec 10 2026)",
+     "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Arizona AG Mayes: Colossus 3 process \"moving far too fast\"",
+   "siteId": "xai-colossus3",
+   "status": "Verified",
+   "detail": "After the Dec 9 vote, Mayes said the process is \"moving far too fast,\" that SpaceX had not answered her Dec 8 letter, and that a data center moratorium is a top legislative priority. Her office did not say whether it would support an appeal.",
+   "sources": [
+    {
+     "label": "Tucson Daily Brief: Colossus 3 Cochise timeline (updated Dec 13 2026)",
+     "url": "https://tucsondailybrief.com/tracking/spacex-cochise-timeline.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Neuralink says FDA allowed unsupervised at-home robotic-arm use",
+   "siteId": "neuralink-fremont",
+   "status": "Verified",
+   "detail": "Neuralink's Dec 8 technical update, reported by TechTimes, says the FDA approved investigating independent at-home use of a robotic arm by some CONVOY participants. TechTimes found no FDA statement confirming it, and Neuralink says the devices remain investigational. Separately, Neuralink announced on Nov 25 an FDA approval of its first pivotal LINK trial for ALS; WIRED (Dec 1) reports that clearance.",
+   "sources": [
+    {
+     "label": "TechTimes: Neuralink Dec 8 update on at-home robotic arm (Dec 10 2026)",
+     "url": "https://www.techtimes.com/articles/332446/20261210/neuralink-says-fda-allowed-unsupervised-robotic-arm-use-home-data-now-trains-brain-decoder.htm"
+    },
+    {
+     "label": "WIRED: Neuralink widens its lead (Dec 1 2026)",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Giga Shanghai builds its 5 millionth car",
+   "siteId": "tesla-shanghai",
+   "status": "Verified",
+   "detail": "Xinhua: a gold Model Y L on Dec 7, 2026, less than 12 months after the 4 millionth vehicle on Dec 8, 2025. Learn My EV's calculation that Shanghai was about 56% of Tesla's Jan–Sep 2026 output is unchanged and is a secondary calculation, not a Tesla figure.",
+   "sources": [
+    {
+     "label": "Xinhua: Shanghai Gigafactory rolls out 5 millionth vehicle (Dec 7 2026)",
+     "url": "https://english.news.cn/20261207/5130ef181ad848888a36567e3a48a55c/c.html"
+    },
+    {
+     "label": "Learn My EV: Giga Shanghai 5 millionth car (Dec 7 2026)",
+     "url": "https://www.learnmyev.com/post/tesla-giga-shanghai-5-million-47-percent-not-half"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "title": "Cochise County Planning & Zoning Commission approved Colossus 3, 7-2",
    "siteId": "xai-colossus3",
    "status": "Verified",
-   "detail": "Zoning commission's special use permit, not final county approval: an appeal to the Board of Supervisors is possible within 15 days; a development agreement and building permits are still needed. SpaceX values the 6 GW campus at about $50B.",
+   "detail": "Special-use permit SU26-22, not a building permit: 13 staff conditions plus two added (offset all water used, with verifiable offsets; no evaporative spray or mist cooling). An appeal to the Board of Supervisors is possible within 15 days, to about Dec 24. The authorization initially covers 747 acres; the Nov 30 application lists about 1,351. A development agreement is still required. SpaceX values the campus at about $50B.",
    "sources": [
     {
      "label": "AZFamily: Cochise County commission votes 7-2 (Dec 10 2026)",
@@ -7578,6 +8630,14 @@
     {
      "label": "MLQ.ai: county approves 6 GW Colossus 3 (Dec 10 2026)",
      "url": "https://mlq.ai/news/arizona-county-approves-spacexs-6-gw-colossus-3-campus-in-a-7-2-vote/"
+    },
+    {
+     "label": "Tucson Daily Brief: Colossus 3 Cochise timeline (updated Dec 13 2026)",
+     "url": "https://tucsondailybrief.com/tracking/spacex-cochise-timeline.html"
+    },
+    {
+     "label": "Arizona Globe: P&Z approves Colossus 3 despite Mayes (Dec 10 2026)",
+     "url": "https://arizonaglobe.com/business/cochise-county-approves-50-billion-spacex-project-despite-mayes-objections/"
     }
    ]
   },
@@ -7631,7 +8691,17 @@
   "Targets and claims, not output: 1M/yr Fremont Optimus, 10M/yr Texas Optimus, 1M/yr Berlin Cybercab, 1.2M Blackwell GPUs at Colossus 2, 420k GB300 at Gun Range & Spam, 8–10 GW at Starbase, 10M Starlink kits/yr, 1 GW/yr orbital compute.",
   "Reported but unconfirmed: Giga Texas night shift, Cortex 2 phase II, Optimus factory steel (drone observers); 'bigger than the original factory' for the Berlin Cybercab hall (employee post).",
   "Giga Mexico is shown as paused (since July 2024); Tesla's latest filings do not mention it.",
-  "Tunnel lines: Vegas operating tunnels come from OpenStreetMap (traced by mappers; underground so not surveyed). The Paradise/airport connector, Music City Loop and Dubai Loop lines are APPROXIMATE (drawn along the streets/stations named by the sources). Approved-but-unbuilt networks (Vegas 68 mi, Dubai full 22.2 km, UAE 150+ km, Nashville ~25 mi) are listed but not drawn because no route geometry is published."
+  "Tunnel lines: Vegas operating tunnels come from OpenStreetMap (traced by mappers; underground so not surveyed). The Paradise/airport connector, Music City Loop and Dubai Loop lines are APPROXIMATE (drawn along the streets/stations named by the sources). Approved-but-unbuilt networks (Vegas 68 mi, Dubai full 22.2 km, UAE 150+ km, Nashville ~25 mi) are listed but not drawn because no route geometry is published.",
+  "Reported, unconfirmed by Tesla (not entered as capacity): a Kalshi post via Crypto Briefing says about 1,000 Optimus robots a week at Fremont by mid-December 2026, more than 10,000 built by the end of November, a late-December stress test at 2,000–2,500 a week, and a commercial Beta around April 2027.",
+  "UNLV campus tunnel: bore complete Dec 11, 2026, not open. Drawn as an approximate point at the Thomas & Mack Center because sources place the station only as the western edge of that parking lot and do not name the second station. No route line.",
+  "Starlink on Dec 21, 2026: 11,137 in orbit and 11,079 active are a third-party Orbinauts tracker count, not a SpaceX figure. The Dec 14 count was 11,154 and 11,096.",
+  "SpaceX 2026 launches: the chart uses 137 orbital attempts from The Space Road. NovΔ mAInd's 139 includes 4 Starship flights. Flight 16 had not flown when this file was updated.",
+  "Compute Census figures for xAI were not used this week. The Dec 21 census page still lists older, smaller published megawatts and does not match the Epoch AI estimates already in the file.",
+  "Clark County's Dec 16 airport-station vote: Legistar had not posted an action or minutes. A third-party page labels the use permit approved; that was not entered as an approval.",
+  "Southaven $40 billion: mayor's projection, not confirmed by SpaceX.",
+  "Fort Bend solar factory, Hutto recycling, Starbase Louisiana and Morgan's Inclusion Tunnel were missing from the map and are now included. Coordinates are approximate. Capacities that were not published are left as not disclosed.",
+  "Starlink customers stay at 13.6 million for Sep 30, 2026. No later company figure was found. Third-party subscriber estimates were not added.",
+  "Q4 2026 Tesla deliveries and storage deployments were not reported, so those charts stop at Q3 2026."
  ],
  "sources": {
   "teslaQ3": {
@@ -7779,8 +8849,8 @@
    "url": "https://starshipdesk.com/s/gigabay-tx/"
   },
   "flight16": {
-   "label": "Starship Desk: Next Starship launch (Flight 16)",
-   "url": "https://starshipdesk.com/launch/"
+   "label": "SpaceX: Starship Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16"
   },
   "flight16faa": {
    "label": "The Space Road: Flight 16 FAA window Dec 16–22",
@@ -7993,6 +9063,14 @@
   "starlink2025": {
    "label": "Starlink on X: 9.2M customers end-2025",
    "url": "https://x.com/Starlink/status/2006476781994520686"
+  },
+  "orbinautsDec21": {
+   "label": "Orbinauts: Starlink tracker (Dec 21 2026)",
+   "url": "https://orbinauts.com/satellites/starlink"
+  },
+  "teslaTexas": {
+   "label": "Drive Tesla: Tesla in Texas report (Dec 20 2026)",
+   "url": "https://driveteslacanada.ca/news/tesla-in-texas-25-billion-investment-update/"
   }
  }
 }
